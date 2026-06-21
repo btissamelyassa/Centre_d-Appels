@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+  body { font-family: 'Plus Jakarta Sans', sans-serif; background: #0b0f19; color: #f1f5f9; }
+  .gradient-bg { background: radial-gradient(circle at top left, #1e1b4b 0%, #0b0f19 60%); }
+  .modal-bg { backdrop-filter: blur(8px); }
+  .custom-card { background: rgba(21, 29, 48, 0.75); border: 1px solid rgba(51, 65, 85, 0.8); backdrop-filter: blur(12px); }
+  .custom-card-hover { transition: all 0.2s ease-in-out; }
+  .custom-card-hover:hover { transform: translateY(-3px); border-color: #6366f1; box-shadow: 0 12px 30px -10px rgba(99, 102, 241, 0.25); }
+  .scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar::-webkit-scrollbar-track { background: #0f172a; }
+  .scrollbar::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+  .scrollbar::-webkit-scrollbar-thumb:hover { background: #475569; }
+  .fade-in { animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  .pulse-glow { animation: pulseGlow 2s infinite; }
+  @keyframes pulseGlow { 0%, 100% { box-shadow: 0 0 5px rgba(34, 197, 94, 0.4); } 50% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.8); } }
